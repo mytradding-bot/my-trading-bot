@@ -1,0 +1,5 @@
+pandas
+pandas_ta
+selenium
+webdriver-manager
+flask
